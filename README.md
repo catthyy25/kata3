@@ -100,5 +100,5 @@ Durante el desarrollo de la kata se utilizaron los siguientes atajos de IntelliJ
 | `Alt + 9` | Abrir la ventana de Git para ver ramas y commits. |
 
 ## Vídeo explicativo
-- **Enlace en YouTube:** (añadir enlace)
-- **Enlace en Drive:** (añadir enlace)
+- **Enlace en YouTube:** https://www.youtube.com/watch?v=lgV18mw8RtE&t=101s 
+- **Enlace en Drive:** https://drive.google.com/file/d/18R8LabdR8NuWjBphxlxkeomQkSRFR6IS/view?usp=sharing
