@@ -1,3 +1,5 @@
+# Kata 3
+
 # Objetivo de la entrega
 El objetivo de esta entrega es practicar el uso de un WebService desde Java: realizar una petición HTTP a una API (RandomUser) con el `HttpClient` del JDK, obtener la respuesta en formato JSON y deserializarla 
 con Gson a entidades de dominio propias. Además, se aplica una arquitectura hexagonal sencilla (modelo, puertos y adaptadores) para que la aplicación no dependa del formato concreto de la API, separando la lógica 
